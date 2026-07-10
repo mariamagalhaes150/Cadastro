@@ -1,0 +1,12 @@
+h1{ 
+    color: #483D8B
+}
+.botao {
+  background: #58074b;
+  transition: all 0.3s ease;
+}
+
+.botao:salvar{
+  background: #a02dff;
+  transform: scale(1.1);
+}
